@@ -6,7 +6,7 @@ export const projects = [
       "Sell on WhatsApp. Get paid with M-Pesa. Oda is a fullstack web application that turns a WhatsApp seller into a real online store",
     tags: [
       "React",
-      "CSS Modules",
+      "Taliwind CSS",
       "Context API",
       "Flask",
       "REST API",
@@ -25,7 +25,7 @@ export const projects = [
       "A civic issue reporting and community engagement platform. Citizens submit reports, upvote them, and track resolution status.",
     tags: [
       "React",
-      "CSS Modules",
+      "Taliwind CSS",
       "Context API",
       "Flask",
       "REST API",
@@ -40,7 +40,7 @@ export const projects = [
     title: "Azam Homes",
     description:
       "A role-based real estate listings platform built with React and flask. Managers post available spaces; admins review and approve them before they appear publicly.",
-    tags: ["React", "CSS Modules", "Context API", "Flask", "REST API"],
+    tags: ["React", "Taliwind CSS", "Context API", "Flask", "REST API"],
     github: "https://github.com/aj-devworks/Azam_homes.git",
     demo: "https://azam-homes.vercel.app/",
     image: "/azam_home.jpeg", // Path to image inside public/
