@@ -37,12 +37,21 @@ export const projects = [
   },
   {
     id: 3,
-    title: "Azam Homes",
+    title: "AzamCars",
     description:
-      "A role-based real estate listings platform built with React and flask. Managers post available spaces; admins review and approve them before they appear publicly.",
-    tags: ["React", "Taliwind CSS", "Context API", "Flask", "REST API"],
-    github: "https://github.com/aj-devworks/Azam_homes.git",
-    demo: "https://azam-homes.vercel.app/",
-    image: "/azam_home.jpeg", // Path to image inside public/
+      "Full-stack car rental platform with M-Pesa payments and online agreement signing. React, Flask, PostgreSQL.",
+    tags: [
+      "React",
+      "Taliwind CSS",
+      "Context API",
+      "Flask",
+      "REST API",
+      "Neon",
+      "Daraj",
+      "Cloudflare",
+    ],
+    github: "https://github.com/aj-devworks/Carhiring-web.git",
+    demo: "https://azam-cars.vercel.app/",
+    image: "/AzamCars.png", // Path to image inside public/
   },
 ];
