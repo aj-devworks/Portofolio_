@@ -4,9 +4,11 @@ const Home = () => {
   return (
     <section id="home" className="home-section">
       <div className="home-content">
-        <span className="greeting">Hi there, I'm</span>
+        <span className="greeting">Hi there👋, I'm</span>
         <h1 className="name">Abdinasir Osman</h1>
-        <h2 className="title">Full-Stack Developer & AI Chatbot Specialist</h2>
+        <h2 className="title">
+          Full-Stack web Developer & AI-Powered Applications
+        </h2>
 
         <span className="footer-status home-status">
           <span className="pulsing-dot"></span>
@@ -14,9 +16,9 @@ const Home = () => {
         </span>
 
         <p className="description">
-          I build modern, high-performance web applications and intelligent AI
-          chatbot solutions. Focused on crafting clean code, smart integrations,
-          and exceptional user experiences.
+          I build modern, high-performance web applications and AI Powered
+          Applications.Focused on crafting clean code, smart integrations, and
+          exceptional user experiences.
         </p>
 
         <div className="cta-buttons">
