@@ -47,7 +47,7 @@ export const projects = [
       "Flask",
       "REST API",
       "Neon",
-      "Daraj",
+      "Daraja",
       "Cloudflare",
     ],
     github: "https://github.com/aj-devworks/Carhiring-web.git",
