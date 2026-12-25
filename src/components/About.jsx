@@ -1,43 +1,57 @@
 import React from "react";
+import "./About.css";
 
 const About = () => {
   return (
     <section id="about" className="about-section">
       <div className="about-container">
-        <h2 className="section-title">About Me</h2>
-
         <div className="about-content">
           <div className="about-image-wrapper">
             <div className="about-image-frame">
               <img
                 src="/Abdinasir.png"
-                alt="Abdinasir Profile"
+                alt="Portrait of Abdinasir"
                 className="about-image"
               />
             </div>
           </div>
 
           <div className="about-text">
-            <p>
-              Hey, I'm Abdinasir — a full-stack developer who genuinely enjoys
-              the moment a messy problem turns into a clean, working solution. I
-              build web applications end to end, from database design to the
-              interface someone actually clicks on.
+            <h2 className="section-title">About me</h2>
+
+            <p className="about-lead">
+              I’m Abdinasir, a full-stack developer who builds web apps and
+              AI-powered applications, from the database to the button someone
+              clicks.
             </p>
             <p>
-              My background is in backend engineering with Flask and RESTful
-              APIs, paired with React on the frontend and PostgreSQL under the
-              hood. I led a team through a full-stack capstone project at
-              Moringa School — architecting the API, running the sprints, and
-              shipping a real, working product with a group of developers
-              relying on me to keep things on track.
+              I work with React on the frontend, Flask and REST APIs on the
+              backend, and PostgreSQL for data. I also use the Claude API to add
+              AI features that help people get real tasks done.
             </p>
             <p>
-              Outside of client work, I'm usually deep in a new tool,
-              contributing to open-source, or reading up on system design — I
-              like understanding not just how to build something, but why it's
-              built that way.
+              At Moringa School, I led a team through our full-stack capstone: I
+              designed the API, ran the sprints and helped ship a working
+              product.
             </p>
+            <p>
+              Outside of projects, I’m usually exploring a new tool or reading
+              about system design, because I like knowing why things are built
+              the way they are.
+            </p>
+
+            <ul className="about-stack" aria-label="Tech stack">
+              {[
+                "React",
+                "JavaScript",
+                "Python",
+                "Flask",
+                "PostgreSQL",
+                "Claude API",
+              ].map((skill) => (
+                <li key={skill}>{skill}</li>
+              ))}
+            </ul>
           </div>
         </div>
       </div>
